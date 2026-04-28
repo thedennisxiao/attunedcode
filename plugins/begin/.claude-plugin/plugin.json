@@ -1,0 +1,11 @@
+{
+  "name": "begin",
+  "version": "0.1.0",
+  "description": "A guided ritual for starting a new project. Walks practitioners through three layers of project infrastructure (user-level CLAUDE.md, project SOUL.md, project CLAUDE.md) in the unhurried voice of a Quaker clearness committee. Invoke with /begin.",
+  "author": {
+    "name": "Dennis Xiao",
+    "url": "https://github.com/thedennisxiao"
+  },
+  "homepage": "https://github.com/thedennisxiao/attunedcode",
+  "license": "MIT"
+}

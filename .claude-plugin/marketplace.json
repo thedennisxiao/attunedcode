@@ -1,0 +1,15 @@
+{
+  "name": "attuned-coding",
+  "owner": {
+    "name": "Dennis Xiao",
+    "url": "https://github.com/thedennisxiao"
+  },
+  "description": "Companion skills for the Attuned Coding workshop. Designed for practitioners drawn to code through presence rather than productivity.",
+  "plugins": [
+    {
+      "name": "begin",
+      "source": "./plugins/begin",
+      "description": "A guided ritual for starting a new project. Walks practitioners through three layers of project infrastructure (user-level CLAUDE.md, project SOUL.md, project CLAUDE.md) in the unhurried voice of a Quaker clearness committee."
+    }
+  ]
+}
