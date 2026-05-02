@@ -9,7 +9,7 @@ These are small skills written for Claude Code. They walk you, one honest questi
 In Claude Code, run these two commands:
 
 ```
-/plugin marketplace add thedennisxiao/attunedcode
+/plugin marketplace add thedennisxiao/attuned-coding-skills
 ```
 
 ```
